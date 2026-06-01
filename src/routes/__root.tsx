@@ -29,14 +29,16 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "The Distribution — India's Content Distribution Network for Creators" },
+      { name: "description", content: "We take your long form content, cut 3 clips daily and distribute across 20+ fan pages on YouTube, Instagram, Facebook and Snapchat. India's first dedicated content distribution network." },
+      { name: "author", content: "THE distribution.in" },
+      { property: "og:title", content: "The Distribution — India's Content Distribution Network for Creators" },
+      { property: "og:description", content: "We take your long form content, cut 3 clips daily and distribute across 20+ fan pages on YouTube, Instagram, Facebook and Snapchat. India's first dedicated content distribution network." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:site", content: "@distribution_in" },
+      { name: "twitter:title", content: "The Distribution — India's Content Distribution Network for Creators" },
+      { name: "twitter:description", content: "We take your long form content, cut 3 clips daily and distribute across 20+ fan pages on YouTube, Instagram, Facebook and Snapchat. India's first dedicated content distribution network." },
     ],
     links: [
       {
